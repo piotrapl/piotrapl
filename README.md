@@ -32,7 +32,7 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
   </div>
 </div>
 
-### UI and Cross-Layer testing
+### UI testing
 
 <div style="overflow-x:auto;">
   <div style="min-width:800px;">
