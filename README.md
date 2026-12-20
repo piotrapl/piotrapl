@@ -16,7 +16,7 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
                 playwright-ts-entities-mcp-ui-tests
               </a>
             </b><br>
-            <b><em>AI-assisted REGON UI drafting & deterministic E2E: Playwright | TypeScript | MCP | Snapshot Spec | CI_Ready</em></b>
+            <b><em>AI-assisted REGON UI drafting & deterministic E2E: Playwright | TypeScript | MCP | CI_Ready</em></b>
           </td>
         </tr>
         <tr>
