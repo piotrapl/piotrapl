@@ -42,8 +42,8 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
           <th align="left" width="120">Project</th>
           <td width="500">
             <b>
-              <a href="https://github.com/piotrapl/playwright-typescript-entities-ui-crosslayer-tests">
-                playwright-typescript-entities-ui-crosslayer-tests
+              <a href="https://github.com/piotrapl/playwright-typescript-entities-ui-tests">
+                playwright-typescript-entities-ui-tests
               </a>
             </b><br>
             <b><em>Verifying UI workflow: Playwright | TypeScript | Playwright HTML report | CI/CD_Ready</em></b>
@@ -52,8 +52,8 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
         <tr>
           <th align="left">CI</th>
           <td>
-              <a href="https://github.com/piotrapl/playwright-typescript-ui-crosslayer-tests">
-              <img src="https://github.com/piotrapl/playwright-typescript-entities-ui-crosslayer-tests/actions/workflows/cross-layer.yml/badge.svg?branch=main" alt="CI">
+              <a href="https://github.com/piotrapl/playwright-typescript-entities-ui-tests">
+              <img src="https://github.com/piotrapl/playwright-typescript-entities-ui-tests/actions/workflows/playwright.yml/badge.svg?branch=main" alt="CI">
             </a>
           </td>
         </tr>
