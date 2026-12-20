@@ -61,7 +61,7 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
     </table>
   </div>
 </div>
-
+<!--
 ### Performance testing
 
 <div style="overflow-x:auto;">
@@ -91,7 +91,7 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
     </table>
   </div>
 </div>
-
+-->
 (*) In case of performance testing a CI badge shows 'failing' status, it indicates: 1. the test run did not meet the predefined performance criteria (thresholds) 
 OR: 2.the performance criteria was met but CI workflow failed because of other issues (the 2nd is valid for any project with CI integration)
 <!--
