@@ -2,6 +2,36 @@
 Clicking a CI badge in one of 'CI' rows will take you to the project’s 'Actions' tab. <br>
 Check out my other QA automation projects in the **'Pinned' section** below the dashboard.
 
+### AI-Assisted & MCP Testing
+
+<div style="overflow-x:auto;">
+  <div style="min-width:800px;">
+    <table style="width:800px; table-layout:fixed;">
+      <tbody>
+        <tr>
+          <th align="left" width="120">Project</th>
+          <td width="500">
+            <b>
+              <a href="https://github.com/piotrapl/playwright-ts-entities-mcp-ui-tests">
+                playwright-ts-entities-mcp-ui-tests
+              </a>
+            </b><br>
+            <b><em>AI-assisted REGON UI drafting & deterministic E2E: Playwright | TypeScript | MCP | Snapshot Spec | CI_Ready</em></b>
+          </td>
+        </tr>
+        <tr>
+          <th align="left">CI</th>
+          <td>
+              <a href="https://github.com/piotrapl/playwright-ts-entities-mcp-ui-tests">
+              <img src="https://github.com/piotrapl/playwright-ts-entities-mcp-ui-tests/workflows/ci.yml/badge.svg?branch=main" alt="CI">
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
 ### UI and Cross-Layer testing
 
 <div style="overflow-x:auto;">
@@ -31,33 +61,6 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
     </table>
   </div>
 </div>
-<!--
-### API testing
-
-<div style="overflow-x:auto;">
-  <div style="min-width:1200px;">
-    <table style="width:1200px; table-layout:fixed;">
-      <tbody>
-        <tr>
-          <th align="left" width="120">Project</th>
-          <td width="400">
-  <b><a href="https://github.com/piotrapl/playwright-typescript-api-tests">playwright-typescript-api-tests</a></b><br>
-  <b><em>Playwright | TypeScript | API_Testing | Generic types</em></b>
-          </td>
-        </tr>
-        <tr>
-          <th align="left">CI</th>
-          <td>
-              <a href="https://github.com/piotrapl/playwright-typescript-api-tests">
-              <img src="https://github.com/piotrapl/playwright-typescript-api-tests/actions/workflows/playwright-api-tests.yml/badge.svg?branch=main" alt="CI">
-            </a>
-          </td>
-       </tr>
-      </tbody>
-    </table>
-  </div>
-</div>
--->
 
 ### Performance testing
 
