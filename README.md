@@ -46,7 +46,7 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
                 playwright-typescript-entities-ui-crosslayer-tests
               </a>
             </b><br>
-            <b><em>Verifying UI workflow against backend API responses: Playwright | TypeScript | Allure Reports | Screenshots & Traces | CI/CD_Ready</em></b>
+            <b><em>Verifying UI workflow: Playwright | TypeScript | Playwright HTML report | CI/CD_Ready</em></b>
           </td>
         </tr>
         <tr>
