@@ -16,7 +16,7 @@ Check out my other QA automation projects in the **'Pinned' section** below the 
                 playwright-ts-entities-mcp-ui-tests
               </a>
             </b><br>
-            <b><em>Drafting search flows from MCP snapshots & deterministic E2E:<br>Playwright | TypeScript | MCP | CI Ready</em></b>
+            <b><em>Drafting search flows from MCP snapshots plus: deterministic E2E tests:<br>Playwright | TypeScript | MCP | CI Ready</em></b>
           </td>
         </tr>
         <tr>
