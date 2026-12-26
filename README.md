@@ -1,5 +1,5 @@
 ### CI dashboard - my test automation projects 
-Clicking a CI badge in one of 'CI' rows will take you to the project’s 'Actions' tab. <br>
+Clicking project's name or it's CI badge will take you to the project’s GitHub page ('Code' tab). <br>
 Check out my other QA automation projects in the **'Pinned' section** below the dashboard.
 
 ### AI-Assisted & MCP Testing
