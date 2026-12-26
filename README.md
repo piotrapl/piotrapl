@@ -2,7 +2,7 @@
 Clicking project's name or it's CI badge will take you to the project’s GitHub page ('Code' tab). <br>
 Check out my other QA automation projects in the **'Pinned' section** below the dashboard.
 
-### AI-Assisted & MCP Testing
+### AI-Guided MCP Drafting
 
 <div style="overflow-x:auto;">
   <div style="min-width:800px;">
